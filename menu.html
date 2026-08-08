@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Menu — Authentic Korean Cuisine</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <!-- Navigation -->
+  <nav class="navbar">
+    <div class="nav-container">
+      <a href="index.html" class="logo">AKC <span>London</span></a>
+      <button class="mobile-menu-btn">☰</button>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="menu.html">Menu</a></li>
+        <li><a href="location.html">Location & Contact</a></li>
+        <li><a href="reservation.html">Reservation</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- Menu Section -->
+  <section class="section" style="padding-top: 7rem;">
+    <div class="section-header">
+      <p class="section-label">Our Kitchen</p>
+      <h2>Menu</h2>
+      <p>Every dish is prepared fresh to order using traditional Korean methods and premium ingredients.</p>
+    </div>
+
+    <!-- Category Filters -->
+    <div class="menu-categories">
+      <button class="category-btn active" data-category="all">All</button>
+      <button class="category-btn" data-category="starters">Starters</button>
+      <button class="category-btn" data-category="mains">Main Dishes</button>
+      <button class="category-btn" data-category="desserts">Desserts</button>
+      <button class="category-btn" data-category="drinks">Drinks</button>
+    </div>
+
+    <!-- Menu Grid -->
+    <div class="menu-grid" id="menuGrid"></div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="footer-content">
+      <div class="footer-logo">Authentic Korean Cuisine</div>
+      <p>42 Frith Street, Soho, London W1D 5LG &nbsp;|&nbsp; +44 20 7439 1234</p>
+      <p style="margin-top:0.5rem;">Open Tue–Sun: 12:00–15:00, 17:30–22:30 (Closed Mon)</p>
+      <p style="margin-top:1.5rem; font-size:0.75rem; opacity:0.5;">© 2025 Authentic Korean Cuisine. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="js/menu-data.js"></script>
+  <script src="js/menu.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
